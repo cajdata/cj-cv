@@ -1,6 +1,6 @@
 # Chris Johnson
 
-> Senior Network Optimization Engineer with 15+ years designing and optimizing large-scale backbone and carrier networks. Based in Denver, CO. Currently at Uniti Group Inc., focused on cost optimization, network consolidation, and infrastructure modernization. Specialties include BGP, MPLS, DWDM, SD-WAN, and carrier WAN at scale.
+> Senior Network Optimization Engineer with 16+ years designing and optimizing large-scale backbone and carrier networks. Based in Denver, CO. Currently at Uniti Group Inc., focused on cost optimization, network consolidation, and infrastructure modernization. Specialties include BGP, MPLS, DWDM, SD-WAN, and carrier WAN at scale.
 
 ## Contact
 
