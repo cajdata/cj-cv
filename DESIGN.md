@@ -38,6 +38,7 @@ The shipped design is a light, editorial, technical-document look. Think printed
 
 - `index.html`: portfolio. Hero with stats, impact metrics, skills table, STAR-format project entries, footer contact.
 - `resume.html`: print-formatted resume (Arial, letter size, 8.5in max width, `@page` rules, small-screen media query). Must remain printable to 2 pages.
+- `chris-johnson-resume.pdf` is rendered from `resume.html` with headless Chrome (letter, default scale, `--no-pdf-header-footer`). Regenerate it whenever resume content changes so the two never drift.
 
 ## Conventions
 

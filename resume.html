@@ -213,6 +213,8 @@
       a { color: #111 !important; text-decoration: none !important; }
       .job { page-break-inside: avoid; }
       section { page-break-inside: avoid; }
+      .experience { page-break-inside: auto; } /* taller than a page; jobs stay intact */
+      h2 { page-break-after: avoid; }
     }
 
     @page {
@@ -353,7 +355,6 @@
 
   <!-- ══════════════════════════════════════════════
        EDUCATION
-       TODO: Fill in from LinkedIn
   ══════════════════════════════════════════════ -->
   <section class="education">
     <h2>Education</h2>
