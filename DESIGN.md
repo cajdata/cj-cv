@@ -25,7 +25,7 @@ The shipped design is a light, editorial, technical-document look. Think printed
 
 - IBM Plex Sans for headings and body. The H1 is large (62px) and light (300) with a bold first name.
 - IBM Plex Mono for eyebrow labels, stats, tags, nav brand, and buttons. Uppercase with letterspacing is reserved for labels, never body copy.
-- Fonts load from Google Fonts with preconnect and an async swap (`media="print"` trick) so render is never blocked. Keep the `<noscript>` fallback.
+- Fonts are self-hosted in `fonts/`: the latin subsets of IBM Plex Sans (one variable file covering weights 300 to 600) and IBM Plex Mono (400 and 500), under the SIL Open Font License in `fonts/OFL.txt`. They are declared with `@font-face` in the homepage's style block and preloaded. The site makes no third-party requests and runs no JavaScript. Keep it that way.
 
 ## Layout
 
