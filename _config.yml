@@ -1,4 +1,5 @@
-# GitHub Pages builds this site with Jekyll. Keep repo-only docs out of the published site.
+# GitHub Pages builds this site with Jekyll. Keep repo-only files out of the published site.
 exclude:
   - DESIGN.md
   - README.md
+  - og-image.svg

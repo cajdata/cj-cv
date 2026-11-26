@@ -1,3 +1,16 @@
 .claude/
 *.DS_Store
 Thumbs.db
+
+# Local working files that must never be published. The repo and the site are public.
+/Profile-3.pdf
+/Top_Skills.JPG
+/blocking_screen.png
+/certs.JPG
+/desktop.pdf
+/google_search.JPG
+/mobile.pdf
+/prevchat.txt
+/profile_snip.JPG
+/tapblok_cover.png
+/screen.png
