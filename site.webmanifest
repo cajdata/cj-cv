@@ -15,6 +15,6 @@
   ],
   "theme_color": "#F6F3EE",
   "background_color": "#F6F3EE",
-  "display": "standalone",
+  "display": "browser",
   "start_url": "/"
 }

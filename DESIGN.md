@@ -39,8 +39,10 @@ The shipped design is a light, editorial, technical-document look. Think printed
 - `index.html`: portfolio. Hero with stats, impact metrics, skills table, STAR-format project entries, footer contact.
 - `resume.html`: print-formatted resume (Arial, letter size, 8.5in max width, `@page` rules, small-screen media query). Must remain printable to 2 pages.
 - `chris-johnson-resume.pdf` is rendered from `resume.html` with headless Chrome (letter, default scale, `--no-pdf-header-footer`). Regenerate it whenever resume content changes so the two never drift.
+- `og-image.png` (1200x630) is rendered from `og-image.svg` with headless Chrome and the site's IBM Plex webfonts. Do not export it from Inkscape, which falls back to Arial and Courier. Its stats must match the homepage hero, so regenerate it whenever one changes.
 
 ## Conventions
 
 - External links: `target="_blank" rel="noopener noreferrer"`. Internal anchor links: no target.
+- Anchor targets carry `scroll-margin-top` equal to the fixed nav's height (50px bar plus 1px rule). Change both together.
 - SEO surfaces (titles, meta descriptions, JSON-LD, OG tags, `llms.txt`) target the phrase "Chris Johnson Network Engineer" and must stay consistent with each other and with the visible page content.

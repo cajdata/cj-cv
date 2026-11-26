@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Chris Johnson | Network Engineer & Senior Network Optimization Engineer</title>
+  <title>Chris Johnson | Network Engineer &amp; Senior Network Optimization Engineer</title>
   <meta name="description" content="Chris Johnson is a Senior Network Engineer with 16+ years designing and optimizing large-scale backbone and carrier networks. Based in Denver, CO at Uniti Group."/>
   <meta name="keywords" content="Chris Johnson, Network Engineer, Senior Network Optimization Engineer, BGP, MPLS, DWDM, Carrier WAN, SD-WAN, Network Consolidation, Denver Colorado, Uniti Group"/>
 
@@ -23,9 +23,12 @@
   <!-- Open Graph -->
   <meta property="og:type"        content="profile"/>
   <meta property="og:url"         content="https://chrisjohnson.cv/"/>
-  <meta property="og:title"       content="Chris Johnson | Network Engineer & Senior Network Optimization Engineer"/>
+  <meta property="og:title"       content="Chris Johnson | Network Engineer &amp; Senior Network Optimization Engineer"/>
   <meta property="og:description" content="Chris Johnson is a Senior Network Engineer with 16+ years designing and optimizing large-scale backbone and carrier networks. Based in Denver, CO at Uniti Group."/>
   <meta property="og:image"       content="https://chrisjohnson.cv/og-image.png"/>
+  <meta property="og:image:type"   content="image/png"/>
+  <meta property="og:image:width"  content="1200"/>
+  <meta property="og:image:height" content="630"/>
   <meta property="og:image:alt"   content="Chris Johnson, Senior Network Optimization Engineer"/>
   <meta property="og:site_name"   content="chrisjohnson.cv"/>
   <meta property="profile:first_name" content="Chris"/>
@@ -33,7 +36,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image"/>
-  <meta name="twitter:title"       content="Chris Johnson | Network Engineer & Senior Network Optimization Engineer"/>
+  <meta name="twitter:title"       content="Chris Johnson | Network Engineer &amp; Senior Network Optimization Engineer"/>
   <meta name="twitter:description" content="Chris Johnson is a Senior Network Engineer with 16+ years designing and optimizing large-scale backbone and carrier networks. Based in Denver, CO at Uniti Group."/>
   <meta name="twitter:image"       content="https://chrisjohnson.cv/og-image.png"/>
 
@@ -61,10 +64,10 @@
       "name": "Uniti Group Inc.",
       "url": "https://www.uniti.com/"
     },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Murray State University"
-    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Murray State University" },
+      { "@type": "CollegeOrUniversity", "name": "Henderson Community College" }
+    ],
     "hasOccupation": {
       "@type": "Occupation",
       "name": "Network Engineer",
@@ -85,8 +88,8 @@
   <!-- Fonts: preconnect to avoid DNS lookup delay, load async to unblock render -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"/>
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"/></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" media="print" onload="this.media='all'"/>
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/></noscript>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -102,7 +105,9 @@
       --mono:       'IBM Plex Mono', 'Courier New', monospace;
     }
 
-    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
 
     body {
       background: var(--bg);
@@ -114,6 +119,27 @@
     }
 
     a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    /* Anchor targets clear the fixed nav (50px bar + 1px rule) */
+    section[id], footer[id] { scroll-margin-top: 51px; }
+
+    /* Keyboard users can jump past the nav; hidden until focused */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      z-index: 200;
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 10px 16px;
+    }
+    .skip-link:focus { left: 8px; }
 
     /* ---- Layout ---- */
     .wrap { max-width: 960px; margin: 0 auto; padding: 0 28px; }
@@ -222,7 +248,7 @@
       color: var(--ink-light);
       margin-top: 3px;
     }
-    .hero-actions { display: flex; gap: 20px; align-items: center; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
     .btn {
       font-family: var(--mono);
       font-size: 11px;
@@ -301,10 +327,11 @@
     }
     .skills-table tr { border-bottom: 1px solid var(--rule); }
     .skills-table tr:first-child { border-top: 1px solid var(--rule); }
-    .skills-table td { padding: 14px 0; vertical-align: top; }
-    .skills-table td:first-child {
+    .skills-table th, .skills-table td { padding: 14px 0; vertical-align: top; text-align: left; }
+    .skills-table th {
       font-family: var(--mono);
       font-size: 11px;
+      font-weight: 400;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--ink-light);
@@ -312,7 +339,7 @@
       padding-right: 32px;
       white-space: nowrap;
     }
-    .skills-table td:last-child {
+    .skills-table td {
       font-size: 14px;
       color: var(--ink-mid);
       line-height: 1.6;
@@ -323,8 +350,9 @@
     .project:first-of-type { border-top: 1px solid var(--rule); }
     .project-meta {
       display: flex;
+      flex-wrap: wrap;
       align-items: baseline;
-      gap: 16px;
+      gap: 2px 16px;
       margin-bottom: 6px;
     }
     .project-title {
@@ -395,7 +423,7 @@
       color: var(--accent);
       text-decoration: none;
     }
-    .footer-links { display: flex; gap: 24px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
     .footer-links a {
       font-family: var(--mono);
       font-size: 11px;
@@ -412,6 +440,9 @@
     }
 
     /* ---- Responsive ---- */
+    @media (max-width: 760px) {
+      .nav-links { gap: 20px; }
+    }
     @media (max-width: 640px) {
       h1 { font-size: 40px; }
       .section-head { grid-template-columns: 1fr; gap: 8px; }
@@ -422,13 +453,26 @@
       .nav-links { display: none; }
       .hero-stats { flex-direction: column; }
       .stat { border-right: none; border-bottom: 1px solid var(--rule); margin-right: 0; }
+      .stat:last-child { border-bottom: none; }
+      .skills-table, .skills-table tbody, .skills-table tr, .skills-table th, .skills-table td { display: block; }
+      .skills-table th { width: auto; padding: 14px 0 4px; white-space: normal; }
+      .skills-table td { padding: 0 0 14px; }
       .footer-row { flex-direction: column; gap: 24px; align-items: flex-start; }
+    }
+
+    /* ---- Print ---- */
+    @media print {
+      nav, .skip-link, .hero-actions { display: none; }
+      .hero { padding-top: 0; }
+      .project, .metric { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav aria-label="Primary">
   <div class="nav-inner">
     <a href="/" class="nav-id">chrisjohnson.cv</a>
     <ul class="nav-links">
@@ -442,7 +486,7 @@
   </div>
 </nav>
 
-<main>
+<main id="main">
 <div class="wrap">
 
   <div class="hero">
@@ -503,15 +547,15 @@
     <table class="skills-table">
       <tbody>
         <tr>
-          <td>Networking</td>
+          <th scope="row">Networking</th>
           <td>BGP, OSPF, MPLS, QoS, DWDM, Carrier WAN</td>
         </tr>
         <tr>
-          <td>Cloud</td>
+          <th scope="row">Cloud</th>
           <td>Azure, AWS, Hybrid Cloud Architecture, Cloud WAN</td>
         </tr>
         <tr>
-          <td>Certifications</td>
+          <th scope="row">Certifications</th>
           <td>CCNA, CCNP Enterprise (in progress), AWS Solutions Architect Associate, AWS Cloud Practitioner, Microsoft Azure Fundamentals (AZ-900), CompTIA A+</td>
         </tr>
       </tbody>
@@ -527,7 +571,7 @@
     <!-- Project 1: Site Exit & Consolidation -->
     <div class="project">
       <div class="project-meta">
-        <div class="project-title">2025 Site Exit &amp; Consolidation Program</div>
+        <h3 class="project-title">2025 Site Exit &amp; Consolidation Program</h3>
         <div class="project-context">Uniti Group &middot; 2025</div>
       </div>
       <div class="project-body">
@@ -555,7 +599,7 @@
     <!-- Project 2: Truth or Consequences Node Insert -->
     <div class="project">
       <div class="project-meta">
-        <div class="project-title">Truth or Consequences Node Insert</div>
+        <h3 class="project-title">Truth or Consequences Node Insert</h3>
         <div class="project-context">Uniti Group &middot; Albuquerque Consolidation</div>
       </div>
       <div class="project-body">
@@ -584,7 +628,7 @@
     <!-- TapBlok -->
     <div class="project">
       <div class="project-meta">
-        <div class="project-title"><a href="https://github.com/cajdata/TapBlok" target="_blank" rel="noopener noreferrer">TapBlok</a></div>
+        <h3 class="project-title"><a href="https://github.com/cajdata/TapBlok" target="_blank" rel="noopener noreferrer">TapBlok</a></h3>
         <div class="project-context">Personal Project</div>
       </div>
       <div class="project-stack">Android &middot; Kotlin &middot; Jetpack Compose &middot; NFC</div>

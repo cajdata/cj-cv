@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Chris Johnson Resume | Network Engineer & Senior Network Optimization Engineer</title>
+  <title>Chris Johnson Resume | Network Engineer &amp; Senior Network Optimization Engineer</title>
   <meta name="description" content="Resume of Chris Johnson, Network Engineer with 16+ years in carrier WAN, IP/MPLS, DWDM, network consolidation, and cost optimization. Senior Network Optimization Engineer at Uniti Group. Based in Denver, CO."/>
   <meta name="keywords" content="Chris Johnson, Network Engineer, Chris Johnson Network Engineer, Network Optimization Engineer, BGP, OSPF, MPLS, DWDM, WAN Architecture, Carrier Networks, Network Consolidation, Cost Optimization, TDM Migration, FTTx, Capacity Planning, Denver Colorado"/>
   <meta name="author" content="Chris Johnson"/>
   <link rel="canonical" href="https://chrisjohnson.cv/resume.html"/>
   <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <meta name="theme-color" content="#ffffff"/>
 
   <!-- Favicons -->
   <link rel="icon" href="/favicon.ico" sizes="any"/>
@@ -21,9 +22,12 @@
   <!-- Open Graph -->
   <meta property="og:type"        content="profile"/>
   <meta property="og:url"         content="https://chrisjohnson.cv/resume.html"/>
-  <meta property="og:title"       content="Chris Johnson Resume | Network Engineer & Senior Network Optimization Engineer"/>
+  <meta property="og:title"       content="Chris Johnson Resume | Network Engineer &amp; Senior Network Optimization Engineer"/>
   <meta property="og:description" content="Resume of Chris Johnson, Network Engineer with 16+ years in carrier WAN, IP/MPLS, DWDM, network consolidation, and cost optimization. Senior Network Optimization Engineer at Uniti Group."/>
   <meta property="og:image"       content="https://chrisjohnson.cv/og-image.png"/>
+  <meta property="og:image:type"   content="image/png"/>
+  <meta property="og:image:width"  content="1200"/>
+  <meta property="og:image:height" content="630"/>
   <meta property="og:image:alt"   content="Chris Johnson, Senior Network Optimization Engineer"/>
   <meta property="og:site_name"   content="chrisjohnson.cv"/>
   <meta property="profile:first_name" content="Chris"/>
@@ -31,7 +35,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image"/>
-  <meta name="twitter:title"       content="Chris Johnson Resume | Network Engineer & Senior Network Optimization Engineer"/>
+  <meta name="twitter:title"       content="Chris Johnson Resume | Network Engineer &amp; Senior Network Optimization Engineer"/>
   <meta name="twitter:description" content="Resume of Chris Johnson, Network Engineer with 16+ years in carrier WAN, IP/MPLS, DWDM, network consolidation, and cost optimization."/>
   <meta name="twitter:image"       content="https://chrisjohnson.cv/og-image.png"/>
 
@@ -63,6 +67,11 @@
       { "@type": "CollegeOrUniversity", "name": "Murray State University" },
       { "@type": "CollegeOrUniversity", "name": "Henderson Community College" }
     ],
+    "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Network Engineer",
+      "occupationalCategory": "15-1241.00"
+    },
     "sameAs": [
       "https://www.linkedin.com/in/christopherallenjohnson/",
       "https://github.com/cajdata"
@@ -202,6 +211,7 @@
       align-items: baseline;
       font-size: 10pt;
     }
+    .edu-entry + .edu-entry { margin-top: 6px; }
 
     .edu-entry .degree { font-weight: 700; }
     .edu-entry .school { color: #444; margin-top: 1px; font-size: 9.5pt; }
@@ -211,10 +221,10 @@
     @media print {
       body { padding: 0; }
       a { color: #111 !important; text-decoration: none !important; }
-      .job { page-break-inside: avoid; }
-      section { page-break-inside: avoid; }
-      .experience { page-break-inside: auto; } /* taller than a page; jobs stay intact */
-      h2 { page-break-after: avoid; }
+      .job { break-inside: avoid; page-break-inside: avoid; }
+      section { break-inside: avoid; page-break-inside: avoid; }
+      .experience { break-inside: auto; page-break-inside: auto; } /* taller than a page; jobs stay intact */
+      h2 { break-after: avoid; page-break-after: avoid; }
     }
 
     @page {
@@ -246,11 +256,13 @@
     <div class="contact-line">
       <span>Denver, CO</span>
       <a href="mailto:christopherallenj@gmail.com">christopherallenj@gmail.com</a>
-      <a href="https://www.linkedin.com/in/christopherallenjohnson/">linkedin.com/in/christopherallenjohnson</a>
-      <a href="https://github.com/cajdata">github.com/cajdata</a>
-      <a href="https://chrisjohnson.cv">chrisjohnson.cv</a>
+      <a href="https://www.linkedin.com/in/christopherallenjohnson/" target="_blank" rel="noopener noreferrer">linkedin.com/in/christopherallenjohnson</a>
+      <a href="https://github.com/cajdata" target="_blank" rel="noopener noreferrer">github.com/cajdata</a>
+      <a href="https://chrisjohnson.cv/">chrisjohnson.cv</a>
     </div>
   </header>
+
+  <main>
 
   <!-- ══════════════════════════════════════════════
        SUMMARY
@@ -268,7 +280,7 @@
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Senior Network Optimization Engineer</span>
+        <h3 class="job-title">Senior Network Optimization Engineer</h3>
         <span class="job-dates">May 2022 – Present</span>
       </div>
       <p class="job-company">Uniti Group Inc. &middot; Denver, CO (Remote)</p>
@@ -281,7 +293,7 @@
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Senior Planning Engineer</span>
+        <h3 class="job-title">Senior Planning Engineer</h3>
         <span class="job-dates">Oct 2014 – May 2022</span>
       </div>
       <p class="job-company">Lumen Technologies &middot; Denver, CO (Remote)</p>
@@ -294,7 +306,7 @@
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Network Planning Engineer</span>
+        <h3 class="job-title">Network Planning Engineer</h3>
         <span class="job-dates">May 2012 – Oct 2014</span>
       </div>
       <p class="job-company">Lumen Technologies &middot; Denver, CO (Remote)</p>
@@ -307,7 +319,7 @@
 
     <div class="job">
       <div class="job-header">
-        <span class="job-title">Network Planning Engineer</span>
+        <h3 class="job-title">Network Planning Engineer</h3>
         <span class="job-dates">Mar 2010 – May 2012</span>
       </div>
       <p class="job-company">Windstream Communications &middot; Evansville, IN</p>
@@ -358,7 +370,7 @@
   ══════════════════════════════════════════════ -->
   <section class="education">
     <h2>Education</h2>
-    <div class="edu-entry" style="margin-bottom: 6px;">
+    <div class="edu-entry">
       <div>
         <p class="degree">Bachelor of Science &middot; Telecommunication Systems Management</p>
         <p class="school">Murray State University</p>
@@ -371,6 +383,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
 </body>
 </html>
