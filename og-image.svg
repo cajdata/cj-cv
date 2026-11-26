@@ -12,8 +12,7 @@
   <!-- Eyebrow -->
   <text x="104" y="138"
         font-family="'IBM Plex Mono', 'Courier New', monospace"
-        font-size="13" letter-spacing="3" fill="#999999"
-        text-transform="uppercase">SENIOR NETWORK OPTIMIZATION ENGINEER</text>
+        font-size="13" letter-spacing="3" fill="#666666">SENIOR NETWORK OPTIMIZATION ENGINEER</text>
 
   <!-- Name: light weight "Chris" -->
   <text x="100" y="240"
@@ -31,29 +30,29 @@
   <!-- Stats -->
   <text x="100" y="430"
         font-family="'IBM Plex Mono', 'Courier New', monospace"
-        font-size="30" font-weight="500" fill="#0B3D91">$2M+</text>
+        font-size="30" font-weight="500" fill="#0B3D91">$3M+</text>
   <text x="100" y="456"
         font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"
-        font-size="13" fill="#999999">Annual savings</text>
+        font-size="13" fill="#666666">Annual savings</text>
 
   <text x="270" y="430"
         font-family="'IBM Plex Mono', 'Courier New', monospace"
-        font-size="30" font-weight="500" fill="#111111">15 yrs</text>
+        font-size="30" font-weight="500" fill="#111111">16 yrs</text>
   <text x="270" y="456"
         font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"
-        font-size="13" fill="#999999">Experience</text>
+        font-size="13" fill="#666666">Experience</text>
 
   <text x="460" y="430"
         font-family="'IBM Plex Mono', 'Courier New', monospace"
         font-size="30" font-weight="500" fill="#111111">120+</text>
   <text x="460" y="456"
         font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif"
-        font-size="13" fill="#999999">Nodes managed</text>
+        font-size="13" fill="#666666">Nodes managed</text>
 
   <!-- Domain -->
   <text x="100" y="560"
         font-family="'IBM Plex Mono', 'Courier New', monospace"
-        font-size="14" fill="#BBBBBB" letter-spacing="1">chrisjohnson.cv</text>
+        font-size="14" fill="#666666" letter-spacing="1">chrisjohnson.cv</text>
 
   <!-- Right side: large faded initials -->
   <text x="1160" y="500"

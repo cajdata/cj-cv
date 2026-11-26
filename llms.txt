@@ -18,13 +18,14 @@ Senior Network Optimization Engineer at Uniti Group Inc. (May 2022 to present), 
 - $261K in monthly recurring costs eliminated in 2025 through 7 site exits and 3 consolidations (57 circuits decommissioned, 634 groomed, zero customer-impacting events).
 - Zero planned downtime during the Truth or Consequences, NM node insert, protecting broadband service to the city during an Albuquerque consolidation.
 - 83% reduction in per-config time via a router configuration template tool adopted by the full engineering team.
-- $2M+ annual savings delivered at Uniti through contract renegotiation, vendor management, and network consolidation.
+- $3M+ annual savings delivered at Uniti through contract renegotiation, vendor management, and network consolidation.
 
 ## Skills
 
-- Networking: BGP, OSPF, MPLS, QoS, DWDM, Carrier WAN, SD-WAN, IP Routing, Capacity Planning, FTTx, TDM-to-IP Migration
-- Cloud: AWS, Microsoft Azure, Hybrid Cloud Architecture
-- Automation: Python, Network Automation, Process Optimization
+- Networking: BGP, OSPF, MPLS, QoS, DWDM, Carrier WAN, SD-WAN, IP Routing, WAN Architecture, Capacity Planning, FTTx, TDM-to-IP Migration, Network Troubleshooting
+- Cloud: AWS, Microsoft Azure, Hybrid Cloud Architecture, Cloud WAN
+- Automation: Network Automation, Process Optimization, Data Analysis
+- Management: Cost Reduction, Contract Negotiation, Network Consolidation, Infrastructure Modernization, Project Portfolio Management, Cross-Functional Leadership
 
 ## Certifications
 

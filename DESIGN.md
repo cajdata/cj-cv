@@ -46,3 +46,5 @@ The shipped design is a light, editorial, technical-document look. Think printed
 - External links: `target="_blank" rel="noopener noreferrer"`. Internal anchor links: no target.
 - Anchor targets carry `scroll-margin-top` equal to the fixed nav's height (50px bar plus 1px rule). Change both together.
 - SEO surfaces (titles, meta descriptions, JSON-LD, OG tags, `llms.txt`) target the phrase "Chris Johnson Network Engineer" and must stay consistent with each other and with the visible page content.
+- Skills: `resume.html` and `llms.txt` carry the same full list, the homepage table is a subset of it, and JSON-LD `knowsAbout` names only skills visible on the page.
+- The public resume page and PDF carry no phone number. A copy with the number is generated locally into `private/`, which is gitignored, for direct applications.
